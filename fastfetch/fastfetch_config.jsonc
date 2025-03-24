@@ -1,0 +1,128 @@
+/* ----------- 💫 https://github.com/JaKooLit 💫 -------- */
+
+{
+  "$schema": "https://github.com/fastfetch-cli/fastfetch/raw/dev/doc/json_schema.json",
+  "logo": {
+    "source": "/home/arthur/.config/fastfetch/IconRole33.png",
+    "type": "kitty",
+    "height": 20,
+    "width": 20,
+    "padding": {
+      "top": 1,
+      "left": 3
+    }
+  },
+  "display": {
+    "color": {
+      "keys": true,
+      "separator": false
+    },
+    "separator": ":",
+    "key": {
+      "width": 14
+    },
+    "paddingLeft": 2
+  },
+  "modules": [
+    "break",
+    {
+      "type": "os",
+      "key": "│   OS",
+      "keyColor": "blue"
+    },
+    {
+      "type": "kernel",
+      "key": "│ ├─  Kernel",
+      "keyColor": "blue"
+    },
+    {
+      "type": "packages",
+      "key": "│ ├─  Packages",
+      "keyColor": "blue"
+    },
+    {
+      "type": "shell",
+      "key": "│ └─  Shell",
+      "keyColor": "blue"
+    },
+    "break",
+    {
+      "type": "wm",
+      "key": "│  WM",
+      "keyColor": "cyan"
+    },
+    {
+      "type": "lm",
+      "key": "│ ├─  LM",
+      "keyColor": "cyan"
+    },
+    {
+      "type": "wmtheme",
+      "key": "│ ├─  WM Theme",
+      "keyColor": "cyan"
+    },
+    {
+      "type": "icons",
+      "key": "│ ├─  Icons",
+      "keyColor": "cyan"
+    },
+    {
+      "type": "terminal",
+      "key": "│ ├─  Terminal",
+      "keyColor": "cyan"
+    },
+    {
+      "type": "wallpaper",
+      "key": "│ └─  Wallpaper",
+      "keyColor": "cyan"
+    },
+    "break",
+    {
+      "type": "host",
+      "key": "│  PC",
+      "keyColor": "magenta"
+    },
+    {
+      "type": "cpu",
+      "key": "│ ├─  CPU",
+      "keyColor": "magenta"
+    },
+    {
+      "type": "gpu",
+      "key": "│ ├─  GPU",
+      "keyColor": "magenta"
+    },
+    {
+      "type": "disk",
+      "key": "│ ├─  Disk",
+      "keyColor": "magenta"
+    },
+    {
+      "type": "memory",
+      "key": "│ ├─  Memory",
+      "keyColor": "magenta"
+    },
+    {
+      "type": "swap",
+      "key": "│ ├─  Swap",
+      "keyColor": "magenta"
+    },
+    {
+      "type": "uptime",
+      "key": "│ ├─  Uptime",
+      "keyColor": "magenta"
+    },
+    {
+      "type": "display",
+      "key": "│ └─  Display",
+      "keyColor": "magenta"
+    },
+    "break",
+    {
+      "type": "battery",
+      "key": "│  Battery",
+      "keyColor": "green"
+    },
+    "break"
+  ]
+}

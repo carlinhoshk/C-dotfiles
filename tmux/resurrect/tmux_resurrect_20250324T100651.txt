@@ -1,0 +1,23 @@
+pane	0	1	0	:	1	carlinhoshk@archlinux:~ | 146x34 | pts/2	:/home/carlinhoshk	1	zsh	:
+pane	0	2	0	:-	1	carlinhoshk@archlinux:~/.config/hypr | 146x34 | pts/4	:/home/carlinhoshk/.config/hypr	1	zsh	:
+pane	0	3	1	:*	1	nvim .config/tmux	:/home/carlinhoshk	1	nvim	:nvim .config/tmux
+pane	0	4	0	:	1	carlinhoshk@archlinux:~ | 146x34 | pts/14	:/home/carlinhoshk	1	zsh	:
+pane	1	1	1	:*	1	carlinhoshk@archlinux:~ | 109x20 | pts/3	:/home/carlinhoshk	1	zsh	:
+pane	2	1	1	:*	1	carlinhoshk@archlinux:~ | 146x34 | pts/5	:/home/carlinhoshk	1	zsh	:
+pane	3	1	1	:*	1	carlinhoshk@archlinux:~ | 95x17 | pts/7	:/home/carlinhoshk	1	zsh	:
+pane	4	1	1	:*	1	carlinhoshk@archlinux:~ | 146x34 | pts/9	:/home/carlinhoshk	1	zsh	:
+pane	4	2	0	:-	1	carlinhoshk@archlinux:~ | 146x34 | pts/10	:/home/carlinhoshk	1	zsh	:
+pane	5	1	1	:*	1	carlinhoshk@archlinux:~ | 146x34 | pts/12	:/home/carlinhoshk	1	zsh	:
+pane	6	1	1	:*	1	carlinhoshk@archlinux:~ | 71x32 | pts/13	:/home/carlinhoshk	1	zsh	:
+window	0	1	:zsh	0	:	bc7d,146x34,0,0,0	:
+window	0	2	:zsh	0	:-	bc80,146x34,0,0,3	:
+window	0	3	:nvim	1	:*	aca4,71x32,0,0,7	:
+window	0	4	:zsh	0	:	5e6f,146x34,0,0,10	:
+window	1	1	:zsh	1	:*	aafe,109x20,0,0,1	:
+window	2	1	:zsh	1	:*	bc7f,146x34,0,0,2	:
+window	3	1	:zsh	1	:*	bf21,95x17,0,0,4	:
+window	4	1	:zsh	1	:*	bc82,146x34,0,0,5	:
+window	4	2	:zsh	0	:-	bc83,146x34,0,0,6	:
+window	5	1	:zsh	1	:*	bc85,146x34,0,0,8	:
+window	6	1	:zsh	1	:*	aca6,71x32,0,0,9	:
+state	6	

@@ -1,0 +1,7 @@
+pane	1	1	1	:*	1	carlinhoshk@archlinux:~ | 95x35 | pts/3	:/home/carlinhoshk	1	zsh	:
+pane	2	1	1	:*	1	nvim .config/tmux	:/home/carlinhoshk	1	nvim	:nvim .config/tmux
+pane	2	2	0	:-	1	carlinhoshk@archlinux:~ | 146x34 | pts/8	:/home/carlinhoshk	1	zsh	:
+window	1	1	:carlinhoshk	1	:*	bb1e,95x35,0,0,1	:
+window	2	1	:carlinhoshk	1	:*	bc7f,146x34,0,0,2	:
+window	2	2	:carlinhoshk	0	:-	bc80,146x34,0,0,3	:
+state	2	1
